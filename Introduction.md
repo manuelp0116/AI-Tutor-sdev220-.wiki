@@ -23,8 +23,7 @@ Brain Spark utilizes Natural Language Processing (NLP) and Machine Learning (ML)
 
 - Understanding and answering questions related to various subjects
 - Providing hints and explanations for complex concepts
-- Adapting its teaching methods based on user feedback
-- Tracking progress and identifying areas for improvement
+- Create practice quizzes based on a user topic
 
 By harnessing the power of AI, Brain Spark provides an unparalleled learning experience that caters to individual needs and helps students reach their full potential.
 
