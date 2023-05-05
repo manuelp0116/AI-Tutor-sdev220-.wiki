@@ -19,7 +19,7 @@ Follow these steps to install Brain Spark on your local machine:
 
 1. **Clone the repository**: Open a terminal or command prompt and run the following command to clone the Brain Spark GitHub repository:
 
-   ```
+   ```bash
    git clone https://github.com/manuelp0116/AI-Tutor-sdev220-.git
    ```
 
@@ -27,13 +27,13 @@ Follow these steps to install Brain Spark on your local machine:
 
 2. **Navigate to the project folder**: Change your working directory to the newly cloned repository:
 
-   ```
+   ```bash
    cd AI-Tutor-sdev220-
    ```
 
 3. **Create a virtual environment (optional but recommended)**: We recommend creating a virtual environment to manage dependencies for Brain Spark. Run the following command to create a new virtual environment:
 
-   ```
+   ```bash
    python -m venv venv
    ```
 
@@ -41,13 +41,13 @@ Follow these steps to install Brain Spark on your local machine:
 
    - On Windows:
 
-     ```
+     ```bash
      .\venv\Scripts\activate
      ```
 
    - On macOS and Linux:
 
-     ```
+     ```bash
      source venv/bin/activate
      ```
 
@@ -55,7 +55,7 @@ Follow these steps to install Brain Spark on your local machine:
 
 4. **Install dependencies**: Install the required packages for Brain Spark by running the following command:
 
-   ```
+   ```bash
    pip install -r requirements.txt
    ```
 
