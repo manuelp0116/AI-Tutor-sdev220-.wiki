@@ -22,9 +22,7 @@ def some_api_call():
 
 The `ModelBase` class is the base class for creating different AI models within Brain Spark. It provides a set of common methods and attributes for managing chat history, storing messages, and interacting with the AI.
 
-### ```python 
-__init__(self, prompt, systemPrompt)
-```
+### `__init__(self, prompt, systemPrompt)`
 
 The constructor for the `ModelBase` class takes two parameters:
 
